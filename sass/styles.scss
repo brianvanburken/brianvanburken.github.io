@@ -1,10 +1,10 @@
 $bg: #0b0e14;
 $fg: #fff;
+$fg-light: #5c6166;
 $baseline: 1.5rem;
-$link-color: #fa3;
+$link-color: #ffb454;
 $code-fg: #bfbdb6;
 $comment: #5a6673;
-$comment-light: #adaeb1;
 
 html.debug {
   background-image: repeating-linear-gradient(
@@ -83,17 +83,6 @@ a code {
   color: $link-color;
 }
 
-a {
-  &:visited {
-    color: darken($link-color, 10%);
-  }
-
-  &:hover,
-  &:focus {
-    color: lighten($link-color, 10%);
-  }
-}
-
 time,
 a[href^="/tags/"] {
   border-radius: 10px;
@@ -118,7 +107,7 @@ a[href^="/tags/"] {
   &:hover,
   &:focus {
     color: $bg;
-    background: lighten($link-color, 10%);
+    background: #ffbf66;
   }
 }
 
@@ -147,20 +136,9 @@ li code {
   margin: 0 2px;
 }
 
-// One combined block keeps the output small; it comes last so it overrides
-// the dark defaults above, while the more specific tag hover rule still wins.
 @media (prefers-color-scheme: light) {
   html {
-    color: $bg;
+    color: $fg-light;
     background: $fg;
-  }
-
-  time,
-  a[href^="/tags/"] {
-    color: $comment-light;
-  }
-
-  a[href^="/tags/"] {
-    background: #{$comment-light}33;
   }
 }
