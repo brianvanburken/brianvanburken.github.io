@@ -3,5 +3,5 @@
   &mdash; {{ page.extra.excerpt | default(value="") }}
   <br />
   <time>{{ page.date | date(format=config.extra.date_format) }}</time>
-  {% include "partials/tags-list.html" %}
+  {%- include "partials/tags-list.html" %}
 </article>
