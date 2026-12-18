@@ -1,7 +1,5 @@
 Published on
-<time datetime="{{ page.date | date(format='%Y-%m-%d') }}" itemprop="datePublished">
-  {{ page.date | date(format=config.extra.date_format) }}
-</time>
+<time itemprop="datePublished">{{ page.date | date(format=config.extra.date_format) }}</time>
 
 <br />
 Tags: {% include "partials/tags-list.html" %}
